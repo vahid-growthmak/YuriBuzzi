@@ -1572,3 +1572,106 @@ textarea.field__input {
     padding-top: 130px;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Mobile polish / fixes
+--------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  /* connector line only makes sense in the 3-column row */
+  .process__line {
+    display: none;
+  }
+  .process__grid {
+    gap: 36px;
+  }
+  .section {
+    padding-block: 64px;
+  }
+}
+
+@media (max-width: 560px) {
+  :root {
+    --pad-x-hero: 24px;
+  }
+  /* Hero */
+  .hero {
+    min-height: auto;
+  }
+  .hero__inner {
+    padding-top: 128px;
+    padding-bottom: 56px;
+    gap: 48px;
+  }
+  .hero__content {
+    max-width: 100%;
+  }
+  .hero__sub {
+    max-width: 100%;
+  }
+  .hero__actions {
+    width: 100%;
+  }
+  .hero__actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .hero__stats {
+    width: 100%;
+    gap: 18px 28px;
+  }
+  .hero__stat {
+    flex: 1 1 30%;
+  }
+
+  /* Nav: keep brand left on small screens */
+  .nav__inner {
+    padding-inline: 24px;
+  }
+
+  /* Tighter section heads + titles on phones */
+  .section-head {
+    margin-bottom: 40px;
+  }
+  .problem__stage {
+    min-height: 0;
+  }
+
+  /* About: image not too tall on phones */
+  .about__media {
+    min-height: 360px;
+  }
+  .about__panel {
+    padding: 48px 24px;
+  }
+
+  /* Pricing / cards comfortable padding */
+  .plan,
+  .value-card,
+  .quote-card {
+    padding: 26px 22px;
+  }
+  .newsletter__card {
+    padding: 40px 24px;
+  }
+  .contact__panel {
+    padding: 28px 22px;
+  }
+
+  /* Footer CTA spacing */
+  .footer {
+    padding-block: 56px 28px;
+  }
+  .footer__cta {
+    margin-bottom: 48px;
+  }
+
+  /* Split media a touch shorter */
+  .split__media {
+    aspect-ratio: 3 / 4;
+  }
+
+  /* Buttons comfortable tap height */
+  .btn {
+    min-height: 46px;
+  }
+}

@@ -15,8 +15,9 @@ export function Navbar({ light = false }: { light?: boolean }) {
   }, []);
 
   return (
-    <header className={`nav ${scrolled || light ? "nav--scrolled" : ""}`}>
-      <div className="nav__inner">
+    <>
+      <header className={`nav ${scrolled || light ? "nav--scrolled" : ""}`}>
+        <div className="nav__inner">
         <nav className="nav__links" aria-label="Main">
           {nav.links.map((l) => (
             <a key={l.label} href={l.href} className="nav__link">
@@ -43,7 +44,8 @@ export function Navbar({ light = false }: { light?: boolean }) {
             <span className="nav__burger-line nav__burger-line--bottom" />
           </button>
         </div>
-      </div>
+        </div>
+      </header>
 
       <div className={`nav__overlay ${open ? "is-open" : ""}`} aria-hidden={!open}>
         <nav className="nav__overlay-links">
@@ -67,6 +69,6 @@ export function Navbar({ light = false }: { light?: boolean }) {
           </a>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
